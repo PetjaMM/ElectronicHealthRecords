@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ProgressStep">
+        <item name="android:layout_width">32dp</item>
+        <item name="android:layout_height">32dp</item>
+
+        <item name="android:background">@drawable/progress_step_circle_default</item>
+
+        <item name="android:gravity">center</item>
+
+        <item name="android:textColor">@color/material_on_surface_disabled</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAppearance">?attr/textAppearanceBody2</item>
+    </style>
+    <style name="ProgressLine">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">2dp</item>
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:background">@color/material_on_surface_disabled</item>
+    </style>
+</resources>
